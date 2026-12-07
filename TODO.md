@@ -30,14 +30,14 @@ Traiter une phase à la fois. Cocher uniquement ce qui est effectivement termin�
 - [x] Ne pas créer d'illustrations génériques ni d'emplacements vides; un schéma n'est envisageable que s'il représente fidèlement un fonctionnement confirmé et porte une légende explicite.
 
 ## 5 — Qualité (20 min)
-- [ ] npm ci.
+- [x] npm ci.
 - [x] npm run lint, npm run typecheck, npm run build; corriger erreurs.
 - [x] Tester navigation, filtres éventuels, langue, URL directes et rechargement, liens, images, mobile 360/390 px et desktop.
-- [ ] Vérifier titre, description, favicon, accessibilité et console navigateur; vérifier dist sans documents internes ni médias non validés.
+- [x] Vérifier titre, description, favicon, accessibilité et console navigateur; vérifier dist sans documents internes ni médias non validés.
 - [ ] README avec commandes et procédure d'ajout de projet/média.
 
 ## 6 — Publication (20 min)
-- [ ] Préparer workflow validation PR et publication main; vérifier YAML.
+- [x] Préparer workflow validation PR et publication main; vérifier YAML.
 - [ ] Présenter diff et liste des fichiers à supprimer; accord explicite avant commit/push/merge.
 - [ ] Propriétaire : Settings > Pages > Source > GitHub Actions, puis fusion vers main et contrôle du workflow.
 - [ ] Vérifier https://alutulu.github.io/ en navigation privée, mobile, liens directs et langue anglaise. Ne déclarer publié qu'après vérification.
